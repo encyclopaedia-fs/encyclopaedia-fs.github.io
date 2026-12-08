@@ -7,7 +7,8 @@
 ```text
 encyclopaedia-fs.github.io/
 ├── _drafts/                   # Holds hidden, yet to be published pages
-│   └── template.html          # Starter template for new wiki articles
+│   ├── template.html          # Starter template for new wiki articles
+│   └── example.html           # Example template for wikis
 ├── _includes/                 # Holds the includes for the pages
 │   └── links.html             # Shared sidebar navigation links for wiki pages
 ├── _layouts/                  # Holds all of the layout pages
@@ -31,7 +32,7 @@ encyclopaedia-fs.github.io/
 1. Copy the contents of `_drafts/template.html`.
 2. Create a new `.html` file inside the `wikis/` folder (e.g., `wikis/new-article.html`).
 3. Update the `title:` in the top YAML Front Matter block (keep `layout: wiki-layout` unchanged).
-4. Write your  make sure to properly tag it.
+4. Write your article, or copy it, and make sure to properly tag it.
 5. Add a link to the new page inside `_includes/links.html` so it appears in the sidebar across all wiki entries.
 
 ## Contact & Community
