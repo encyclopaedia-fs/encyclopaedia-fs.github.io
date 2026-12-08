@@ -63,6 +63,13 @@ a {
 .right-box  { grid-area: right; }
 .bottom-box { grid-area: bottom; }
 
+.left-box,
+.right-box {
+  position: sticky;
+  top: 1rem;
+  align-self: start;
+}
+
 /* REARRANGE GRID FOR PHONES */
 @media (max-width: 700px) {
   body {
@@ -74,5 +81,10 @@ a {
       "left"
       "right"
       "bottom";
-  }
+    }
+
+    .left-box,
+    .right-box {
+      position: static;
+    }
 }
