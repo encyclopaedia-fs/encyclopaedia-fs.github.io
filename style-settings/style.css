@@ -37,7 +37,6 @@ body {
   background-color: var(--back-color);
   color: var(--text-color);
   font-size: var(--font-size);
-  transition: background-color 0.3s, color 0.3s, font-size 0.2s;
   min-height: 100vh;
   width: 60%;
   margin: 0 auto;
