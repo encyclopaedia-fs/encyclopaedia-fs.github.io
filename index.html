@@ -9,8 +9,35 @@
   <meta property="og:image" content="https://encyclopaedia-fs.github.io/prithvi.jpg">
   <meta property="og:url" content="https://encyclopaedia-fs.github.io">
   <meta property="og:type" content="website">
+
+  <style>
+  :root{
+    --back-color: #1a1a1a;
+    --text-color: #ffffff;
+    --link-color: #66b2ff;
+  }
+
+  body:has(#theme-checkbox:checked){
+    --back-color: #ffffff;
+    --text-color: #1a1a1a;
+    --link-color: #0056b3;
+  }
+  
+  a {
+    color: var(--link-color);
+  }
+  body{
+    background-color: var(--back-color);
+    color: var(--text-color);
+    transition: background-color 0.3s, color 0.3s;
+  }
+    
+  </style>
+  
 </head>
 <body>
+  <input type="checkbox" id="theme-checkbox"><label for="theme-checkbox">Light Mode</label>
+  
   <h1>Encyclopædia Fortuna Seffaxi</h1>
   <p>Welcome to the Encyclopædia Fortuna Seffaxi collaborative worldbuilding project!</p>
   <p>Check out <a href="home.html">Encyclopædia</a> to start reading!</p>
