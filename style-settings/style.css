@@ -38,7 +38,8 @@ body {
   color: var(--text-color);
   font-size: var(--font-size);
   min-height: 100vh;
-  width: 60%;
+  width: max(780px, 60%);
+  max-width: 100%;
   margin: 0 auto;
   padding: 1rem;
   box-sizing: border-box;
@@ -68,10 +69,13 @@ a {
   position: sticky;
   top: 1rem;
   align-self: start;
+  max-height: calc(100vh - 2rem);
+  overflow-y: auto;
+  padding-right: 0.5rem;
 }
 
 /* REARRANGE GRID FOR PHONES */
-@media (max-width: 700px) {
+@media (max-width: 780px) {
   body {
     width: 100%;
     grid-template-columns: 1fr;
@@ -83,8 +87,12 @@ a {
       "bottom";
     }
 
-    .left-box,
-    .right-box {
-      position: static;
-    }
+  .left-box,
+  .right-box {
+    position: static;
+    max-height: none;
+    overflow-y: visible;
+    padding-right: 0;
+  }
 }
+
