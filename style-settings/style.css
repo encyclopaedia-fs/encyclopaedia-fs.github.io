@@ -4,6 +4,7 @@
   --text-color: #ffffff;
   --link-color: #66b2ff;
   --font-size: 16px;
+  --box-border: rgba(255, 255, 255, 0.12);
 }
 
 /* ALTERNATE LIGHT MODE */
@@ -11,6 +12,7 @@ body:has(#color-light:checked) {
   --back-color: #ffffff;
   --text-color: #1a1a1a;
   --link-color: #0056b3;
+  --box-border: rgba(0, 0, 0, 0.12);
 }
 
 /* BROWSER PREFERENCE MODE */
@@ -19,6 +21,7 @@ body:has(#color-light:checked) {
     --back-color: #ffffff;
     --text-color: #1a1a1a;
     --link-color: #0056b3;
+    --box-border: rgba(0, 0, 0, 0.12);
   }
 }
 
@@ -75,4 +78,14 @@ a {
       "right"
       "bottom";
   }
+}
+
+/* GRID BOX STYLING */
+.left-box,
+.middle-box,
+.right-box,
+.bottom-box {
+  border: 1px solid var(--box-border);
+  border-radius: 8px;
+  padding: 1rem;
 }
