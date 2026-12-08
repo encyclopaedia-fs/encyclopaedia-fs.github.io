@@ -11,38 +11,120 @@
   <meta property="og:type" content="website">
 
   <style>
+  /*DEFAULT DARK MODE*/
   :root{
     --back-color: #1a1a1a;
     --text-color: #ffffff;
     --link-color: #66b2ff;
+    --font-size: 16px;
   }
-
-  body:has(#theme-checkbox:checked){
+  /*ALTERNATE LIGHT MODE*/
+  body:has(#color-light:checked){
     --back-color: #ffffff;
     --text-color: #1a1a1a;
     --link-color: #0056b3;
   }
-  
+
+  /*BROWSER PREFFERENCE MODE*/
+  @media (prefers-color-scheme: light) {
+    body:has(#color-auto:checked) {
+      --back-color: #ffffff;
+      --text-color: #1a1a1a;
+      --link-color: #0056b3;
+    }
+  }
+
+  /*SMALL TEXT*/
+  body:has(#size-small:checked) {
+    --font-size: 14px;
+  }
+
+  /*LARGE TEXT*/
+  body:has(#size-large:checked) {
+    --font-size: 20px;
+  }
+
+  /*MAIN BODY FORMATTING AND DIVISION*/
+  body {
+    background-color: var(--back-color);
+    color: var(--text-color);
+    font-size: var(--font-size);
+    min-height: 100vh;
+    width: 60%;
+    margin: 0 auto;
+    padding: 1rem;
+    box-sizing: border-box;
+
+    display: grid;
+    gap: 2rem;
+    grid-template-columns: 180px 1fr 180px;
+    grid-template-rows: 1fr auto;
+    grid-template-areas:
+    "left   middle right"
+    "bottom bottom bottom";
+    }
+
+  /*FONT FORMATTING*/
   a {
     color: var(--link-color);
   }
-  body{
-    background-color: var(--back-color);
-    color: var(--text-color);
-    transition: background-color 0.3s, color 0.3s;
+
+  /*GRID*/
+  .left-box   { grid-area: left; }
+  .middle-box { grid-area: middle; }
+  .right-box  { grid-area: right; }
+  .bottom-box { grid-area: bottom; }
+
+  /*REARRANGE GRID FOR PHONES*/
+  @media (max-width: 700px) {
+    body {
+      width: 100%;
+      grid-template-columns: 1fr;
+      grid-template-rows: auto;
+      grid-template-areas:
+        "middle"
+        "left"
+        "right"
+        "bottom";
+    }
   }
-    
   </style>
   
 </head>
 <body>
-  <input type="checkbox" id="theme-checkbox"><label for="theme-checkbox">Light Mode</label>
+  <!--LEFT BOX-->
+  <aside class="left-box">
+    <p><strong>Text</strong><br>
+      <input type="radio" name="text-size" id="size-small"><label for="size-small">Small</label><br>
+      <input type="radio" name="text-size" id="size-standard" checked><label for="size-standard">Standard</label><br>
+      <input type="radio" name="text-size" id="size-large"><label for="size-large">Large</label>
+    </p>
+    
+    <p><strong>Color</strong><br>
+      <input type="radio" name="color-theme" id="color-dark" checked><label for="color-dark">Dark</label><br>
+      <input type="radio" name="color-theme" id="color-light"><label for="color-light">Light</label><br>
+      <input type="radio" name="color-theme" id="color-auto"><label for="color-auto">Automatic</label>
+    </p>
+  </aside>
   
-  <h1>Encyclopædia Fortuna Seffaxi</h1>
-  <p>Welcome to the Encyclopædia Fortuna Seffaxi collaborative worldbuilding project!</p>
-  <p>Check out <a href="home.html">Encyclopædia</a> to start reading!</p>
-  <h2>Contact us!</h2>
-  <p>Join our <a href="https://discord.gg/SRn2qu2nz">discord</a> to chat!</p>
-  <p>Or send us an <a href="mailto:encyclopaedia.fs@gmail.com">email</a>!</p>
+  <!--RIGHT BOX-->
+  <aside class="right-box">
+    <p><strong>Navigation</strong></p>
+    <p><a href="home.html">Encyclopædia</a></p>
+  </aside>
+
+  <!--BOTTOM BOX-->
+  <footer class="bottom-box">
+    <p><strong>Contact us!</strong></p>
+    <p> Join our <a href="https://discord.gg/SRn2qu2nz">discord!</a></p> 
+    <p>OR</p>
+    <P>Send us an email at <a href="mailto:encyclopaedia.fs@gmail.com">encyclopaedia.fs@gmail.com</a>!</p>
+  </footer>
+  
+  <main class="middle-box">
+    <h1>Encyclopædia Fortuna Seffaxi</h1>
+    <p>Welcome to the Encyclopædia Fortuna Seffaxi collaborative worldbuilding project!</p>
+    <p>Check out <a href="home.html">Encyclopædia</a> to start reading!</p>
+  </main>
 </body>
 </html>
