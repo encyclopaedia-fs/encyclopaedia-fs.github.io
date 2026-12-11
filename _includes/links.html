@@ -4,7 +4,7 @@
 {% assign grouped = wiki_pages | group_by: "category" | sort: "name" %}
 
 {% for group in grouped %}
-  <details open>
+  <details data-category="{{ group.name }}">
     <summary><strong>{{ group.name }}</strong></summary>
     {% assign items = group.items | sort: "title" %}
     {% for item in items %}
