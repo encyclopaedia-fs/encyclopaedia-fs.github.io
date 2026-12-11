@@ -20,7 +20,7 @@ encyclopaedia-fs.github.io/
 │   ├── sophie.html            # Sophie's profile page
 │   └── tudor.html             # Tudor's profile page
 ├── style-settings/            # Holds files relating to styling
-│   ├── settings.js            # Text size & color theme switcher logic
+│   ├── settings.js            # Text size & color theme switcher & drop-down state logic
 │   └── style.css              # Site-wide styling and layout rules
 ├── wikis/                     # Lore articles & encyclopaedia entries
 ├── README.md
