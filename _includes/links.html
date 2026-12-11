@@ -1,12 +1,15 @@
 <p><strong>Lore &amp; Articles</strong></p>
 
-<details open>
-  <summary><strong>Countries!</strong></summary>
-  <p><a href="/wikis/fortuna-seffaxi">Fortuna Seffaxi</a></p>
-</details>
+{% assign wiki_pages = site.pages | where_exp: "p", "p.url contains '/wikis/'" | where_exp: "p", "p.url != '/wikis/home.html'" | where_exp: "p", "p.category" %}
+{% assign grouped = wiki_pages | group_by: "category" | sort: "name" %}
 
-<details open>
-  <summary><strong>Space!</strong></summary>
-  <p><a href="/wikis/crystal-palace">Crystal Palace</a></p>
-  <p><a href="/wikis/space-program">Space Program</a></p>
-</details>
+{% for group in grouped %}
+  <details>
+    <summary><strong>{{ group.name }}</strong></summary>
+    {% assign items = group.items | sort: "title" %}
+    {% for item in items %}
+      {% assign clean_url = item.url | remove: ".html" %}
+      <p><a href="{{ clean_url }}">{{ item.title }}</a></p>
+    {% endfor %}
+  </details>
+{% endfor %}
