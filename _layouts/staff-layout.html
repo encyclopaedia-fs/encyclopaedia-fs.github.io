@@ -13,7 +13,7 @@
   <link rel="stylesheet" href="/style-settings/style.css">
 </head>
 <body>
-  <!--LEFT BOX-->
+  <!--LEFT BOX / SETTINGS-->
   <aside class="left-box">
     <p><strong>Text</strong><br>
       <input type="radio" name="text-size" id="size-small"><label for="size-small">Small</label><br>
@@ -28,7 +28,7 @@
     </p>
   </aside>
   
-  <!--RIGHT BOX-->
+  <!--RIGHT BOX / NAVIGATIONS & STAFF-->
   <aside class="right-box">
     <p><strong>About the Team!</strong></p>
     <p><a href="/staff/sophie">Sophie</a></p>
@@ -39,18 +39,20 @@
     <p><a href="/wikis/home">Encyclopædia</a></p>
   </aside>
 
-  <!--BOTTOM BOX-->
+  <!--BOTTOM BOX / CONTACT US-->
   <footer class="bottom-box">
     <p><strong>Contact us!</strong></p>
     <p> Join our <a href="https://discord.gg/SRn2qu2nz">discord!</a></p> 
     <p>OR</p>
     <p>Send us an email at <a href="mailto:encyclopaedia.fs@gmail.com">encyclopaedia.fs@gmail.com</a>!</p>
   </footer>
-  
+
+  <!--MAIN BOX / PAGE CONTENT-->
   <main class="middle-box">
      {{ content }}
   </main>
 
+  <!--SCRIPT KEEPS SETTINGS AND DROPDOWNS UPDATED-->
   <script src="/style-settings/settings.js"></script>
 </body>
 </html>
