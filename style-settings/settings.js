@@ -25,16 +25,15 @@ document.querySelectorAll('input[name="color-theme"]').forEach((radio) => {
 //SCRIPT UPDATES STORED DROP DOWN STATES CLIENT SIDE
 document.querySelectorAll('.right-box details[data-category]').forEach((details) => {
   const key = 'wiki-cat-' + details.dataset.category;
+  const savedState = localStorage.getItem(key);
 
-  if (localStorage.getItem(key) === 'open') {
+  if (savedState === 'open') {
     details.open = true;
+  } else if (savedState === 'closed') {
+    details.open = false;
   }
 
   details.addEventListener('toggle', () => {
-    if (details.open) {
-      localStorage.setItem(key, 'open');
-    } else {
-      localStorage.removeItem(key);
-    }
+    localStorage.setItem(key, details.open ? 'open' : 'closed');
   });
 });
