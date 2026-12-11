@@ -20,3 +20,19 @@ document.querySelectorAll('input[name="color-theme"]').forEach((radio) => {
     localStorage.setItem('efs-color-theme', radio.id);
   });
 });
+
+document.querySelectorAll('.right-box details[data-category]').forEach((details) => {
+  const key = 'wiki-cat-' + details.dataset.category;
+
+  if (localStorage.getItem(key) === 'open') {
+    details.open = true;
+  }
+
+  details.addEventListener('toggle', () => {
+    if (details.open) {
+      localStorage.setItem(key, 'open');
+    } else {
+      localStorage.removeItem(key);
+    }
+  });
+});
