@@ -64,6 +64,7 @@ a {
 .right-box  { grid-area: right; }
 .bottom-box { grid-area: bottom; }
 
+/*LEFT AND RIGHT BOXES SCROLL INDEPENDENTLY AND ONLY IF THEY ARE LONGER THAN MAIN BOX*/
 .left-box,
 .right-box {
   position: sticky;
