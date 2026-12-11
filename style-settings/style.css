@@ -24,7 +24,7 @@ body:has(#color-light:checked) {
 
 /* SMALL TEXT */
 body:has(#size-small:checked) {
-  --font-size: 14px;
+  --font-size: 12px;
 }
 
 /* LARGE TEXT */
