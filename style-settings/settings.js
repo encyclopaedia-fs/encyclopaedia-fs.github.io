@@ -1,3 +1,4 @@
+//SCRIPT UPDATES STORED SETTINGS CLIENT SIDE
 const savedSize = localStorage.getItem('efs-text-size');
 const savedColor = localStorage.getItem('efs-color-theme');
 
@@ -21,6 +22,7 @@ document.querySelectorAll('input[name="color-theme"]').forEach((radio) => {
   });
 });
 
+//SCRIPT UPDATES STORED DROP DOWN STATES CLIENT SIDE
 document.querySelectorAll('.right-box details[data-category]').forEach((details) => {
   const key = 'wiki-cat-' + details.dataset.category;
 
