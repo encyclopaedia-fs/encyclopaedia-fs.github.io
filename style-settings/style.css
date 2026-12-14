@@ -38,7 +38,7 @@ body {
   color: var(--text-color);
   font-size: var(--font-size);
   min-height: 100vh;
-  width: max(780px, 60%);
+  width: max(900px, 82%);
   max-width: 100%;
   margin: 0 auto;
   padding: 1rem;
@@ -46,7 +46,7 @@ body {
 
   display: grid;
   gap: 2rem;
-  grid-template-columns: 180px 1fr 180px;
+  grid-template-columns: minmax(160px, 1fr) minmax(0, 3.6fr) minmax(160px, 1fr);
   grid-template-rows: 1fr auto;
   grid-template-areas:
     "left   middle right"
@@ -110,7 +110,7 @@ a {
   margin: 0 auto 0.35rem;
 }
 
-@media (max-width: 780px) {
+@media (max-width: 900px) {
   body {
     width: 100%;
     grid-template-columns: 1fr;
