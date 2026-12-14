@@ -38,7 +38,7 @@ body {
   color: var(--text-color);
   font-size: var(--font-size);
   min-height: 100vh;
-  width: max(900px, 82%);
+  width: max(900px, 82%, 2100px);
   max-width: 100%;
   margin: 0 auto;
   padding: 1rem;
