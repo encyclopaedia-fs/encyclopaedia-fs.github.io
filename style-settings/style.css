@@ -38,7 +38,7 @@ body {
   color: var(--text-color);
   font-size: var(--font-size);
   min-height: 100vh;
-  width: max(900px, 82%, 2100px);
+  width: clamp(900px, 82%, 2100px);
   max-width: 100%;
   margin: 0 auto;
   padding: 1rem;
@@ -73,6 +73,18 @@ a {
   max-height: calc(100vh - 2rem);
   overflow-y: auto;
   padding-right: 0.5rem;
+}
+
+/* ALIGN LEFT SIDEBAR SYMMETRICALLY AGAINST MIDDLE COLUMN */
+.left-box {
+  justify-self: end;
+  text-align: right;
+  padding-right: 0;
+  padding-left: 0.5rem;
+}
+
+.right-box {
+  justify-self: start;
 }
 
 /* WIKIPEDIA-STYLE INFOBOX */
@@ -131,8 +143,11 @@ a {
   .left-box,
   .right-box {
     position: static;
+    justify-self: stretch;
     max-height: none;
     overflow-y: visible;
+    padding-left: 0;
     padding-right: 0;
+    text-align: left;
   }
 }
