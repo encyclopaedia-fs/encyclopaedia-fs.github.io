@@ -78,7 +78,7 @@ a {
 /* WIKIPEDIA-STYLE INFOBOX */
 .infobox {
   float: right;
-  width: 260px;
+  width: clamp(240px, 28%, 380px);
   max-width: 100%;
   margin: 0 0 1rem 1.25rem;
   border: 1px solid color-mix(in srgb, var(--text-color) 25%, transparent);
