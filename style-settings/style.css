@@ -78,7 +78,7 @@ a {
 /* ALIGN LEFT SIDEBAR SYMMETRICALLY AGAINST MIDDLE COLUMN */
 .left-box {
   justify-self: end;
-  text-align: right;
+  text-align: left;
   padding-right: 0;
   padding-left: 0.5rem;
 }
