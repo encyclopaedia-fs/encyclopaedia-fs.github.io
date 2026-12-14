@@ -75,7 +75,41 @@ a {
   padding-right: 0.5rem;
 }
 
-/* REARRANGE GRID FOR PHONES */
+/* WIKIPEDIA-STYLE INFOBOX */
+.infobox {
+  float: right;
+  width: 260px;
+  max-width: 100%;
+  margin: 0 0 1rem 1.25rem;
+  border: 1px solid color-mix(in srgb, var(--text-color) 25%, transparent);
+  border-collapse: collapse;
+  font-size: 0.9em;
+  line-height: 1.4;
+}
+
+.infobox th,
+.infobox td {
+  padding: 0.45rem 0.6rem;
+  border-top: 1px solid color-mix(in srgb, var(--text-color) 15%, transparent);
+  text-align: left;
+  vertical-align: top;
+}
+
+.infobox caption,
+.infobox thead th {
+  padding: 0.55rem;
+  font-weight: bold;
+  text-align: center;
+  background-color: color-mix(in srgb, var(--text-color) 10%, transparent);
+}
+
+.infobox img {
+  display: block;
+  max-width: 100%;
+  height: auto;
+  margin: 0 auto 0.35rem;
+}
+
 @media (max-width: 780px) {
   body {
     width: 100%;
@@ -86,7 +120,13 @@ a {
       "left"
       "right"
       "bottom";
-    }
+  }
+
+  .infobox {
+    float: none;
+    width: 100%;
+    margin: 0 0 1rem 0;
+  }
 
   .left-box,
   .right-box {
@@ -96,4 +136,3 @@ a {
     padding-right: 0;
   }
 }
-
