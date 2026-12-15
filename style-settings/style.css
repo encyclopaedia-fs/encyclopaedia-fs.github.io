@@ -216,7 +216,7 @@ a {
 .palette-card[data-preset="purp"]     { background-color: #160f24; color: #f3e8ff; border-color: #c084fc; }
 .palette-card[data-preset="purp"]     .card-link { color: #c084fc; }
 
-.palette-card[data-preset="pink"]     { background-color: #240f1b; color: #fce7f3; border-color: #f472b6; }
+.palette-card[data-preset="pink"]     { background-color: #000000; color: #fce7f3; border-color: #f472b6; }
 .palette-card[data-preset="pink"]     .card-link { color: #f472b6; }
 
 #reset-colors {
