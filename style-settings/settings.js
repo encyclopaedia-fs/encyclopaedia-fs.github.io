@@ -4,7 +4,7 @@ const themePresets = {
   amoled:   { bg: '#000000', text: '#f2f2f2', link: '#66b2ff', label: 'AMOLED Dark' },
   light:    { bg: '#ffffff', text: '#1a1a1a', link: '#0056b3', label: 'Light' },
   lightish: { bg: '#f4f1ea', text: '#2b2824', link: '#1d5fa7', label: 'Light-ish' },
-  purple:     { bg: '#000000', text: '#f3e8ff', link: '#c084fc', label: 'Purple' },
+  purple:   { bg: '#000000', text: '#f3e8ff', link: '#c084fc', label: 'Purple' },
   pink:     { bg: '#000000', text: '#fce7f3', link: '#f472b6', label: 'Pink' }
 };
 
