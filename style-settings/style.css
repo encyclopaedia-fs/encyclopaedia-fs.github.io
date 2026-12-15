@@ -213,7 +213,7 @@ a {
 .palette-card[data-preset="lightish"] { background-color: #f4f1ea; color: #2b2824; border-color: #1d5fa7; }
 .palette-card[data-preset="lightish"] .card-link { color: #1d5fa7; }
 
-.palette-card[data-preset="purp"]     { background-color: #160f24; color: #f3e8ff; border-color: #c084fc; }
+.palette-card[data-preset="purp"]     { background-color: #000000; color: #f3e8ff; border-color: #c084fc; }
 .palette-card[data-preset="purp"]     .card-link { color: #c084fc; }
 
 .palette-card[data-preset="pink"]     { background-color: #000000; color: #fce7f3; border-color: #f472b6; }
