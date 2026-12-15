@@ -5,7 +5,7 @@ const themePresets = {
   light:    { bg: '#ffffff', text: '#1a1a1a', link: '#0056b3', label: 'Light' },
   lightish: { bg: '#f4f1ea', text: '#2b2824', link: '#1d5fa7', label: 'Light-ish' },
   purp:     { bg: '#160f24', text: '#f3e8ff', link: '#c084fc', label: 'Purple' },
-  pink:     { bg: '#240f1b', text: '#fce7f3', link: '#f472b6', label: 'Pink' }
+  pink:     { bg: '#000000', text: '#fce7f3', link: '#f472b6', label: 'Pink' }
 };
 
 function applyCustomColors(bg, text, link) {
