@@ -1,0 +1,32 @@
+---
+layout: landing-layout
+title: Appearance Settings
+---
+<h1>Appearance Settings</h1>
+<p>Choose a theme preset or pick custom colors below. Selecting a preset or custom color adds a <strong>Custom</strong> option to your left sidebar so you can switch back and forth anytime.</p>
+
+<h2>Theme Presets</h2>
+<div class="preset-group">
+  <button type="button" data-preset="dark">Dark <span class="swatch-link">Aa</span></button>
+  <button type="button" data-preset="amoled">AMOLED Dark <span class="swatch-link">Aa</span></button>
+  <button type="button" data-preset="light">Light <span class="swatch-link">Aa</span></button>
+  <button type="button" data-preset="lightish">Light-ish <span class="swatch-link">Aa</span></button>
+  <button type="button" data-preset="purp">Purp <span class="swatch-link">Aa</span></button>
+  <button type="button" data-preset="pink">Pink <span class="swatch-link">Aa</span></button>
+</div>
+
+<h2>Custom Colors</h2>
+<div class="picker-row">
+  <label for="pick-bg">Background:</label>
+  <input type="color" id="pick-bg" value="#1a1a1a">
+</div>
+<div class="picker-row">
+  <label for="pick-text">Text:</label>
+  <input type="color" id="pick-text" value="#ffffff">
+</div>
+<div class="picker-row">
+  <label for="pick-link">Links:</label>
+  <input type="color" id="pick-link" value="#66b2ff">
+</div>
+
+<p><button type="button" id="reset-colors">Reset to Default</button></p>
