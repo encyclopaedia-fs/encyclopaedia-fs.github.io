@@ -3,30 +3,62 @@ layout: landing-layout
 title: Appearance Settings
 ---
 <h1>Appearance Settings</h1>
-<p>Choose a theme preset or pick custom colors below. Selecting a preset or custom color adds a <strong>Custom</strong> option to your left sidebar so you can switch back and forth anytime.</p>
+<p>Click any palette card below to apply it across the site.</p>
 
-<h2>Theme Presets</h2>
-<div class="preset-group">
-  <button type="button" data-preset="dark">Dark <span class="swatch-link">Aa</span></button>
-  <button type="button" data-preset="amoled">AMOLED Dark <span class="swatch-link">Aa</span></button>
-  <button type="button" data-preset="light">Light <span class="swatch-link">Aa</span></button>
-  <button type="button" data-preset="lightish">Light-ish <span class="swatch-link">Aa</span></button>
-  <button type="button" data-preset="purp">Purp <span class="swatch-link">Aa</span></button>
-  <button type="button" data-preset="pink">Pink <span class="swatch-link">Aa</span></button>
+<div class="palette-grid">
+  <button type="button" class="palette-card" data-preset="dark" data-label="Dark">
+    <span class="card-title">Dark</span>
+    <span class="card-sample">Sample heading &amp; body text</span>
+    <span class="card-link">Sample hyperlink</span>
+    <span class="swatch-row"><span class="swatch-dot" style="background:#1a1a1a;"></span>BG: #1a1a1a</span>
+    <span class="swatch-row"><span class="swatch-dot" style="background:#ffffff;"></span>Text: #ffffff</span>
+    <span class="swatch-row"><span class="swatch-dot" style="background:#66b2ff;"></span>Link: #66b2ff</span>
+  </button>
+
+  <button type="button" class="palette-card" data-preset="amoled" data-label="AMOLED Dark">
+    <span class="card-title">AMOLED Dark</span>
+    <span class="card-sample">Sample heading &amp; body text</span>
+    <span class="card-link">Sample hyperlink</span>
+    <span class="swatch-row"><span class="swatch-dot" style="background:#000000;"></span>BG: #000000</span>
+    <span class="swatch-row"><span class="swatch-dot" style="background:#f2f2f2;"></span>Text: #f2f2f2</span>
+    <span class="swatch-row"><span class="swatch-dot" style="background:#66b2ff;"></span>Link: #66b2ff</span>
+  </button>
+
+  <button type="button" class="palette-card" data-preset="light" data-label="Light">
+    <span class="card-title">Light</span>
+    <span class="card-sample">Sample heading &amp; body text</span>
+    <span class="card-link">Sample hyperlink</span>
+    <span class="swatch-row"><span class="swatch-dot" style="background:#ffffff;"></span>BG: #ffffff</span>
+    <span class="swatch-row"><span class="swatch-dot" style="background:#1a1a1a;"></span>Text: #1a1a1a</span>
+    <span class="swatch-row"><span class="swatch-dot" style="background:#0056b3;"></span>Link: #0056b3</span>
+  </button>
+
+  <button type="button" class="palette-card" data-preset="lightish" data-label="Light-ish">
+    <span class="card-title">Light-ish</span>
+    <span class="card-sample">Sample heading &amp; body text</span>
+    <span class="card-link">Sample hyperlink</span>
+    <span class="swatch-row"><span class="swatch-dot" style="background:#f4f1ea;"></span>BG: #f4f1ea</span>
+    <span class="swatch-row"><span class="swatch-dot" style="background:#2b2824;"></span>Text: #2b2824</span>
+    <span class="swatch-row"><span class="swatch-dot" style="background:#1d5fa7;"></span>Link: #1d5fa7</span>
+  </button>
+
+  <button type="button" class="palette-card" data-preset="purp" data-label="Purp">
+    <span class="card-title">Purp</span>
+    <span class="card-sample">Sample heading &amp; body text</span>
+    <span class="card-link">Sample hyperlink</span>
+    <span class="swatch-row"><span class="swatch-dot" style="background:#160f24;"></span>BG: #160f24</span>
+    <span class="swatch-row"><span class="swatch-dot" style="background:#f3e8ff;"></span>Text: #f3e8ff</span>
+    <span class="swatch-row"><span class="swatch-dot" style="background:#c084fc;"></span>Link: #c084fc</span>
+  </button>
+
+  <button type="button" class="palette-card" data-preset="pink" data-label="Pink">
+    <span class="card-title">Pink</span>
+    <span class="card-sample">Sample heading &amp; body text</span>
+    <span class="card-link">Sample hyperlink</span>
+    <span class="swatch-row"><span class="swatch-dot" style="background:#240f1b;"></span>BG: #240f1b</span>
+    <span class="swatch-row"><span class="swatch-dot" style="background:#fce7f3;"></span>Text: #fce7f3</span>
+    <span class="swatch-row"><span class="swatch-dot" style="background:#f472b6;"></span>Link: #f472b6</span>
+  </button>
 </div>
 
-<h2>Custom Colors</h2>
-<div class="picker-row">
-  <label for="pick-bg">Background:</label>
-  <input type="color" id="pick-bg" value="#1a1a1a">
-</div>
-<div class="picker-row">
-  <label for="pick-text">Text:</label>
-  <input type="color" id="pick-text" value="#ffffff">
-</div>
-<div class="picker-row">
-  <label for="pick-link">Links:</label>
-  <input type="color" id="pick-link" value="#66b2ff">
-</div>
-
-<p><button type="button" id="reset-colors">Reset to Default</button></p>
+<p><button type="button" id="reset-colors">Reset to Automatic</button></p>
