@@ -64,7 +64,7 @@ a {
 .right-box  { grid-area: right; }
 .bottom-box { grid-area: bottom; }
 
-/*LEFT AND RIGHT BOXES SCROLL INDEPENDENTLY AND ONLY IF THEY ARE LONGER THAN MAIN BOX*/
+/* LEFT AND RIGHT BOXES SCROLL INDEPENDENTLY AND ONLY IF THEY ARE LONGER THAN MAIN BOX */
 .left-box,
 .right-box {
   position: sticky;
@@ -121,6 +121,7 @@ a {
   height: auto;
   margin: 0 auto 0.35rem;
 }
+
 /* AUTHOR'S COMMENTS (HIDDEN BY DEFAULT) */
 .author-comment {
   --stripe-color: var(--link-color);
@@ -213,11 +214,11 @@ a {
 .palette-card[data-preset="lightish"] { background-color: #f4f1ea; color: #2b2824; border-color: #1d5fa7; }
 .palette-card[data-preset="lightish"] .card-link { color: #1d5fa7; }
 
-.palette-card[data-preset="purp"]     { background-color: #000000; color: #f3e8ff; border-color: #c084fc; }
-.palette-card[data-preset="purp"]     .card-link { color: #c084fc; }
-
 .palette-card[data-preset="purple"]   { background-color: #000000; color: #f3e8ff; border-color: #c084fc; }
 .palette-card[data-preset="purple"]   .card-link { color: #c084fc; }
+
+.palette-card[data-preset="pink"]     { background-color: #000000; color: #fce7f3; border-color: #f472b6; }
+.palette-card[data-preset="pink"]     .card-link { color: #f472b6; }
 
 #reset-colors {
   padding: 0.45rem 0.85rem;
