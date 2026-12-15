@@ -7,13 +7,14 @@
   <meta property="og:title" content="{{ page.title }} - Encyclopædia">
   <meta property="og:description" content="Encyclopædia Fortuna-Seffaxi is a collaborative world building project run by Tudor and Sophie!">
   <meta property="og:image" content="https://encyclopaedia-fs.github.io/assets/prithvi.jpg">
-  <meta property="og:url" content="https://encyclopaedia-fs.github.io{{page.url}}">
+  <meta property="og:url" content="https://encyclopaedia-fs.github.io{{page.url | remove: ".html"}}">
   <meta property="og:type" content="website">
 
   <link rel="stylesheet" href="/style-settings/style.css">
+  <script src="/style-settings/settings.js"></script>
 </head>
 <body>
-  <!--LEFT BOX / SETTINGS-->
+  <!--LEFT BOX-->
   <aside class="left-box">
     <p><strong>Text</strong><br>
       <input type="radio" name="text-size" id="size-small"><label for="size-small">Small</label><br>
@@ -24,34 +25,36 @@
     <p><strong>Color</strong><br>
       <input type="radio" name="color-theme" id="color-dark"><label for="color-dark">Dark</label><br>
       <input type="radio" name="color-theme" id="color-light"><label for="color-light">Light</label><br>
-      <input type="radio" name="color-theme" id="color-auto" checked><label for="color-auto">Automatic</label>
+      <input type="radio" name="color-theme" id="color-auto" checked><label for="color-auto">Automatic</label><span id="custom-theme-option" hidden><br>
+      <input type="radio" name="color-theme" id="color-custom"><label for="color-custom">Custom</label></span>
+    </p>
+
+    <p><strong>Notes</strong><br>
+      <input type="checkbox" id="show-comments"><label for="show-comments">Author's Comments</label>
     </p>
   </aside>
   
-  <!--RIGHT BOX / SETTINGS-->
+  <!--RIGHT BOX-->
   <aside class="right-box">
-  <p><strong>Navigation</strong></p>
+    <p><strong>Navigation</strong></p>
     <p><a href="https://encyclopaedia-fs.github.io/">Home</a></p>
     <p><a href="/wikis/home">Encyclopædia</a></p>
+    <p><a href="/style-settings/settings">Settings</a></p>
 
     {% include links.html %}
   </aside>
 
-  <!--BOTTOM BOX CONTACT US-->
+  <!--BOTTOM BOX-->
   <footer class="bottom-box">
     <p><strong>Contact us!</strong></p>
-    <p> Join our <a href="https://discord.gg/SRn2qu2nz">discord!</a></p> 
+    <p>Join our <a href="https://discord.gg/SRn2qu2nz">discord!</a></p> 
     <p>OR</p>
     <p>Send us an email at <a href="mailto:encyclopaedia.fs@gmail.com">encyclopaedia.fs@gmail.com</a>!</p>
   </footer>
-
-  <!--MAIN BOX / PAGE CONTENT-->
+  
   <main class="middle-box">
-     {{ content }}
+    {{ content }}
   </main>
-
-  <!--SCRIPT / KEEPS SETTINGS AND DROP DOWNS UPDATES-->
-  <script src="/style-settings/settings.js"></script>
 </body>
 </html>
 
