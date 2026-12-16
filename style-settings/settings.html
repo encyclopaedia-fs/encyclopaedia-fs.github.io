@@ -6,59 +6,17 @@ title: Appearance Settings
 <p>Click any palette card below to apply it across the site.</p>
 
 <div class="palette-grid">
-  <button type="button" class="palette-card" data-preset="dark" data-label="Dark">
-    <span class="card-title">Dark</span>
+  {% for t in site.data.themes %}
+  <button type="button" class="palette-card" data-preset="{{ t.id }}">
+    <span class="card-title">{{ t.label }}</span>
     <span class="card-sample">Sample heading &amp; body text</span>
     <span class="card-link">Sample hyperlink</span>
-    <span class="swatch-row"><span class="swatch-dot" style="background:#1a1a1a;"></span>BG: #1a1a1a</span>
-    <span class="swatch-row"><span class="swatch-dot" style="background:#ffffff;"></span>Text: #ffffff</span>
-    <span class="swatch-row"><span class="swatch-dot" style="background:#66b2ff;"></span>Link: #66b2ff</span>
+    <span class="swatch-row"><span class="swatch-dot" style="background:{{ t.bg }};"></span>BG: {{ t.bg }}</span>
+    <span class="swatch-row"><span class="swatch-dot" style="background:{{ t.text }};"></span>Text: {{ t.text }}</span>
+    <span class="swatch-row"><span class="swatch-dot" style="background:{{ t.link }};"></span>Link: {{ t.link }}</span>
+    <span class="swatch-row"><span class="swatch-dot" style="background:{{ t.heading }};"></span>Heading: {{ t.heading }}</span>
   </button>
-
-  <button type="button" class="palette-card" data-preset="amoled" data-label="AMOLED Dark">
-    <span class="card-title">AMOLED Dark</span>
-    <span class="card-sample">Sample heading &amp; body text</span>
-    <span class="card-link">Sample hyperlink</span>
-    <span class="swatch-row"><span class="swatch-dot" style="background:#000000;"></span>BG: #000000</span>
-    <span class="swatch-row"><span class="swatch-dot" style="background:#f2f2f2;"></span>Text: #f2f2f2</span>
-    <span class="swatch-row"><span class="swatch-dot" style="background:#66b2ff;"></span>Link: #66b2ff</span>
-  </button>
-
-  <button type="button" class="palette-card" data-preset="light" data-label="Light">
-    <span class="card-title">Light</span>
-    <span class="card-sample">Sample heading &amp; body text</span>
-    <span class="card-link">Sample hyperlink</span>
-    <span class="swatch-row"><span class="swatch-dot" style="background:#ffffff;"></span>BG: #ffffff</span>
-    <span class="swatch-row"><span class="swatch-dot" style="background:#1a1a1a;"></span>Text: #1a1a1a</span>
-    <span class="swatch-row"><span class="swatch-dot" style="background:#0056b3;"></span>Link: #0056b3</span>
-  </button>
-
-  <button type="button" class="palette-card" data-preset="lightish" data-label="Light-ish">
-    <span class="card-title">Light-ish</span>
-    <span class="card-sample">Sample heading &amp; body text</span>
-    <span class="card-link">Sample hyperlink</span>
-    <span class="swatch-row"><span class="swatch-dot" style="background:#f4f1ea;"></span>BG: #f4f1ea</span>
-    <span class="swatch-row"><span class="swatch-dot" style="background:#2b2824;"></span>Text: #2b2824</span>
-    <span class="swatch-row"><span class="swatch-dot" style="background:#1d5fa7;"></span>Link: #1d5fa7</span>
-  </button>
-
-  <button type="button" class="palette-card" data-preset="purple" data-label="Purple">
-    <span class="card-title">Purple</span>
-    <span class="card-sample">Sample heading &amp; body text</span>
-    <span class="card-link">Sample hyperlink</span>
-    <span class="swatch-row"><span class="swatch-dot" style="background:#000000;"></span>BG: #000000</span>
-    <span class="swatch-row"><span class="swatch-dot" style="background:#f3e8ff;"></span>Text: #f3e8ff</span>
-    <span class="swatch-row"><span class="swatch-dot" style="background:#c084fc;"></span>Link: #c084fc</span>
-  </button>
-
-  <button type="button" class="palette-card" data-preset="pink" data-label="Pink">
-    <span class="card-title">Pink</span>
-    <span class="card-sample">Sample heading &amp; body text</span>
-    <span class="card-link">Sample hyperlink</span>
-    <span class="swatch-row"><span class="swatch-dot" style="background:#000000;"></span>BG: #000000</span>
-    <span class="swatch-row"><span class="swatch-dot" style="background:#fce7f3;"></span>Text: #fce7f3</span>
-    <span class="swatch-row"><span class="swatch-dot" style="background:#f472b6;"></span>Link: #f472b6</span>
-  </button>
+  {% endfor %}
 </div>
 
 <p><button type="button" id="reset-colors">Reset to Automatic</button></p>
