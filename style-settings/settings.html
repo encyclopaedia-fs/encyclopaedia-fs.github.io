@@ -9,8 +9,6 @@ title: Appearance Settings
   {% for t in site.data.themes %}
   <button type="button" class="palette-card" data-preset="{{ t.id }}">
     <span class="card-title">{{ t.label }}</span>
-    <span class="card-sample">Sample heading &amp; body text</span>
-    <span class="card-link">Sample hyperlink</span>
     <span class="card-table">
       <span class="card-table-head">
         <span>Table Header</span>
@@ -21,6 +19,8 @@ title: Appearance Settings
         <span>Data</span>
       </span>
     </span>
+    <span class="card-sample">Sample heading &amp; body text</span>
+    <span class="card-link">Sample hyperlink</span>
     <span class="swatch-row"><span class="swatch-dot" style="background:{{ t.bg }};"></span>BG: {{ t.bg }}</span>
     <span class="swatch-row"><span class="swatch-dot" style="background:{{ t.text }};"></span>Text: {{ t.text }}</span>
     <span class="swatch-row"><span class="swatch-dot" style="background:{{ t.link }};"></span>Link: {{ t.link }}</span>
