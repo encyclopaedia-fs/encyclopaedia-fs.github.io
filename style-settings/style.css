@@ -1,24 +1,38 @@
+---
+---
+{% assign dark = site.data.themes | where: "id", "dark" | first %}
+{% assign light = site.data.themes | where: "id", "light" | first %}
+
 /* DEFAULT DARK MODE */
 :root {
-  --back-color: #1a1a1a;
-  --text-color: #ffffff;
-  --link-color: #66b2ff;
+  --back-color: {{ dark.bg }};
+  --text-color: {{ dark.text }};
+  --link-color: {{ dark.link }};
+  --heading-color: {{ dark.heading }};
+  --border-color: {{ dark.border }};
+  --surface-color: {{ dark.surface }};
   --font-size: 16px;
 }
 
 /* ALTERNATE LIGHT MODE */
 :root:has(#color-light:checked) {
-  --back-color: #ffffff;
-  --text-color: #1a1a1a;
-  --link-color: #0056b3;
+  --back-color: {{ light.bg }};
+  --text-color: {{ light.text }};
+  --link-color: {{ light.link }};
+  --heading-color: {{ light.heading }};
+  --border-color: {{ light.border }};
+  --surface-color: {{ light.surface }};
 }
 
 /* BROWSER PREFERENCE MODE */
 @media (prefers-color-scheme: light) {
   :root:has(#color-auto:checked) {
-    --back-color: #ffffff;
-    --text-color: #1a1a1a;
-    --link-color: #0056b3;
+    --back-color: {{ light.bg }};
+    --text-color: {{ light.text }};
+    --link-color: {{ light.link }};
+    --heading-color: {{ light.heading }};
+    --border-color: {{ light.border }};
+    --surface-color: {{ light.surface }};
   }
 }
 
@@ -87,13 +101,24 @@ a {
   justify-self: start;
 }
 
+/* HEADINGS & SEPARATORS */
+h1, h2, h3, h4, h5, h6 {
+  color: var(--heading-color);
+}
+
+hr {
+  border: none;
+  border-top: 1px solid var(--border-color);
+  margin: 1.5rem 0;
+}
+
 /* WIKIPEDIA-STYLE INFOBOX */
 .infobox {
   float: right;
   width: clamp(240px, 33.33%, 380px);
   max-width: 100%;
   margin: 0 0 1rem 1.25rem;
-  border: 1px solid color-mix(in srgb, var(--text-color) 25%, transparent);
+  border: 1px solid var(--border-color);
   border-collapse: collapse;
   font-size: 0.9em;
   line-height: 1.4;
@@ -102,7 +127,7 @@ a {
 .infobox th,
 .infobox td {
   padding: 0.45rem 0.6rem;
-  border-top: 1px solid color-mix(in srgb, var(--text-color) 15%, transparent);
+  border-top: 1px solid var(--border-color);
   text-align: left;
   vertical-align: top;
 }
@@ -112,7 +137,14 @@ a {
   padding: 0.55rem;
   font-weight: bold;
   text-align: center;
-  background-color: color-mix(in srgb, var(--text-color) 10%, transparent);
+  background-color: var(--surface-color);
+  color: var(--heading-color);
+}
+
+.infobox tbody th[colspan="2"] {
+  text-align: center;
+  background-color: var(--surface-color);
+  color: var(--heading-color);
 }
 
 .infobox img {
@@ -201,37 +233,32 @@ a {
   flex-shrink: 0;
 }
 
-/* INDIVIDUAL CARD THEMES */
-.palette-card[data-preset="dark"]     { background-color: #1a1a1a; color: #ffffff; border-color: #66b2ff; }
-.palette-card[data-preset="dark"]     .card-link { color: #66b2ff; }
-
-.palette-card[data-preset="amoled"]   { background-color: #000000; color: #f2f2f2; border-color: #66b2ff; }
-.palette-card[data-preset="amoled"]   .card-link { color: #66b2ff; }
-
-.palette-card[data-preset="light"]    { background-color: #ffffff; color: #1a1a1a; border-color: #0056b3; }
-.palette-card[data-preset="light"]    .card-link { color: #0056b3; }
-
-.palette-card[data-preset="lightish"] { background-color: #f4f1ea; color: #2b2824; border-color: #1d5fa7; }
-.palette-card[data-preset="lightish"] .card-link { color: #1d5fa7; }
-
-.palette-card[data-preset="purple"]   { background-color: #000000; color: #f3e8ff; border-color: #c084fc; }
-.palette-card[data-preset="purple"]   .card-link { color: #c084fc; }
-
-.palette-card[data-preset="pink"]     { background-color: #000000; color: #fce7f3; border-color: #f472b6; }
-.palette-card[data-preset="pink"]     .card-link { color: #f472b6; }
+/* INDIVIDUAL CARD THEMES (AUTO-GENERATED FROM _data/themes.yml) */
+{% for t in site.data.themes %}
+.palette-card[data-preset="{{ t.id }}"] {
+  background-color: {{ t.bg }};
+  color: {{ t.text }};
+  border-color: {{ t.border }};
+}
+.palette-card[data-preset="{{ t.id }}"] .card-title {
+  color: {{ t.heading }};
+}
+.palette-card[data-preset="{{ t.id }}"] .card-link {
+  color: {{ t.link }};
+}
+{% endfor %}
 
 #reset-colors {
   padding: 0.45rem 0.85rem;
-  border: 1px solid #666666;
-  border-color: color-mix(in srgb, var(--text-color) 30%, transparent);
-  background-color: color-mix(in srgb, var(--text-color) 8%, transparent);
+  border: 1px solid var(--border-color);
+  background-color: var(--surface-color);
   color: var(--text-color);
   font-size: 0.95em;
   cursor: pointer;
 }
 
 #reset-colors:hover {
-  background-color: color-mix(in srgb, var(--text-color) 16%, transparent);
+  filter: brightness(1.1);
 }
 
 @media (max-width: 900px) {
