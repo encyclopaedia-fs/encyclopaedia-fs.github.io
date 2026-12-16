@@ -182,9 +182,8 @@ hr {
 }
 
 .palette-card {
-  display: flex;
-  flex-direction: column;
-  align-items: flex-start;
+  display: block;
+  width: 100%;
   padding: 1.1rem 1.2rem;
   border-radius: 8px;
   border: 2px solid #666666;
@@ -195,36 +194,34 @@ hr {
   transition: transform 0.12s ease, filter 0.12s ease;
 }
 
-.palette-card:hover {
-  transform: translateY(-2px);
-  filter: brightness(1.08);
-}
-
 .palette-card .card-title {
+  display: block;
   font-size: 1.15em;
   font-weight: bold;
   margin-bottom: 0.35rem;
 }
 
 .palette-card .card-sample {
+  display: block;
   font-size: 0.9em;
   margin-bottom: 0.25rem;
 }
 
 .palette-card .card-link {
+  display: inline-block;
   font-size: 0.9em;
   text-decoration: underline;
-  margin-bottom: 0.9rem;
+  margin-bottom: 0.75rem;
 }
 
 .palette-card .card-table {
-  display: flex;
-  flex-direction: column;
-  width: 100%;
-  margin-bottom: 0.9rem;
+  float: right;
+  width: 46%;
+  margin: 0 0 0.5rem 0.75rem;
   border: 1px solid #666666;
   font-size: 0.8em;
 }
+
 
 .palette-card .card-table-head,
 .palette-card .card-table-row {
