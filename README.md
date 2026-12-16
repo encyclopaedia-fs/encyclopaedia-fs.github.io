@@ -8,20 +8,21 @@
 encyclopaedia-fs.github.io/
 ├── _drafts/                   # Holds hidden, yet to be published pages
 │   ├── template.html          # Starter template for new wiki articles
-│   └── example.html           # Example template for wikis
-├── _includes/                 # Holds the includes for the pages
-│   └── links.html             # Shared sidebar navigation links for wiki pages
+│   └── example.html           # Full example with infobox & author comments
+├── _includes/                 # Holds reusable Jekyll partials
+│   └── links.html             # Auto-generates categorized sidebar dropdowns
 ├── _layouts/                  # Holds all of the layout pages
-│   ├── landing-layout.html    # Layout for the main landing page
+│   ├── landing-layout.html    # Layout for the main landing & settings pages
 │   ├── staff-layout.html      # Layout for team member bio pages
 │   └── wiki-layout.html       # Layout for encyclopaedia lore entries
-├── assets/                    # Holds all of the site wide assets
-├── staff/                     # Holds all of the staff profile pages
+├── assets/                    # Holds site-wide images and media
+├── staff/                     # Holds team member profile pages
 │   ├── sophie.html            # Sophie's profile page
 │   └── tudor.html             # Tudor's profile page
-├── style-settings/            # Holds files relating to styling
-│   ├── settings.js            # Text size & color theme switcher & drop-down state logic
-│   └── style.css              # Site-wide styling and layout rules
+├── style-settings/            # Holds styling, theme logic, and settings page
+│   ├── settings.html          # Appearance settings & theme palette cards
+│   ├── settings.js            # Text size, theme presets, author notes & dropdown state logic
+│   └── style.css              # Site-wide styling, grid layout, infobox & theme rules
 ├── wikis/                     # Lore articles & encyclopaedia entries
 ├── README.md
 └── index.html                 # Homepage
@@ -29,11 +30,12 @@ encyclopaedia-fs.github.io/
 
 ## How to Add a New Wiki Page
 
-1. Copy the contents of `_drafts/template.html`.
+1. Copy the contents of `_drafts/template.html` (or check `_drafts/example.html` for infobox and author comment examples).
 2. Create a new `.html` file inside the `wikis/` folder (e.g., `wikis/new-article.html`).
-3. Update the `title:` in the top YAML Front Matter block (keep `layout: wiki-layout` unchanged).
-4. Write your article, or copy it, and make sure to properly tag it.
-5. Add a link to the new page inside `_includes/links.html` so it appears in the sidebar across all wiki entries.
+3. Update `title:` and `category:` in the top YAML Front Matter block (keep `layout: wiki-layout` unchanged).
+4. Write your article using semantic HTML (`<h1>`, `<h2>`, `<h3>`, `<p>`), optionally adding a `<table class="infobox">` or `<div class="author-comment tudor|sophie|joint">` block.
+5. Commit the file to `main`—Jekyll will automatically add it under the matching category dropdown in the sidebar.
+
 
 ## Contact & Community
 
