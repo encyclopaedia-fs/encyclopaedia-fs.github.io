@@ -1,0 +1,55 @@
+- id: dark
+  label: Dark
+  builtin: color-dark
+  bg: "#1a1a1a"
+  text: "#ffffff"
+  link: "#66b2ff"
+  heading: "#93c5fd"
+  border: "#404040"
+  surface: "#262626"
+
+- id: amoled
+  label: AMOLED Dark
+  bg: "#000000"
+  text: "#f2f2f2"
+  link: "#66b2ff"
+  heading: "#7dd3fc"
+  border: "#262626"
+  surface: "#121212"
+
+- id: light
+  label: Light
+  builtin: color-light
+  bg: "#ffffff"
+  text: "#1a1a1a"
+  link: "#0056b3"
+  heading: "#0f3d7a"
+  border: "#cccccc"
+  surface: "#f2f4f7"
+
+- id: lightish
+  label: Light-ish
+  bg: "#f4f1ea"
+  text: "#2b2824"
+  link: "#1d5fa7"
+  heading: "#5c3a21"
+  border: "#d6cfc2"
+  surface: "#e8e2d5"
+
+- id: purple
+  label: Purple
+  bg: "#000000"
+  text: "#f3e8ff"
+  link: "#c084fc"
+  heading: "#d8b4fe"
+  border: "#4c1d95"
+  surface: "#170b2b"
+
+- id: pink
+  label: Pink
+  bg: "#000000"
+  text: "#fce7f3"
+  link: "#f472b6"
+  heading: "#f9a8d4"
+  border: "#831843"
+  surface: "#260917"
