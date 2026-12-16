@@ -217,6 +217,30 @@ hr {
   margin-bottom: 0.9rem;
 }
 
+.palette-card .card-table {
+  display: flex;
+  flex-direction: column;
+  width: 100%;
+  margin-bottom: 0.9rem;
+  border: 1px solid #666666;
+  font-size: 0.8em;
+}
+
+.palette-card .card-table-head,
+.palette-card .card-table-row {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  padding: 0.3rem 0.5rem;
+}
+
+.palette-card .card-table-head {
+  font-weight: bold;
+}
+
+.palette-card .card-table-row {
+  border-top: 1px solid #666666;
+}
+
 .palette-card .swatch-row {
   display: flex;
   align-items: center;
@@ -245,6 +269,14 @@ hr {
 }
 .palette-card[data-preset="{{ t.id }}"] .card-link {
   color: {{ t.link }};
+}
+.palette-card[data-preset="{{ t.id }}"] .card-table,
+.palette-card[data-preset="{{ t.id }}"] .card-table-row {
+  border-color: {{ t.border }};
+}
+.palette-card[data-preset="{{ t.id }}"] .card-table-head {
+  background-color: {{ t.surface }};
+  color: {{ t.heading }};
 }
 {% endfor %}
 
