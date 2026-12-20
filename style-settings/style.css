@@ -133,15 +133,11 @@ hr {
 }
 
 .infobox caption,
-.infobox thead th {
+.infobox thead th,
+.infobox th[colspan],
+.infobox td[colspan] {
   padding: 0.55rem;
   font-weight: bold;
-  text-align: center;
-  background-color: var(--surface-color);
-  color: var(--heading-color);
-}
-
-.infobox tbody th[colspan="2"] {
   text-align: center;
   background-color: var(--surface-color);
   color: var(--heading-color);
@@ -152,6 +148,11 @@ hr {
   max-width: 100%;
   height: auto;
   margin: 0 auto 0.35rem;
+}
+
+.infobox ul {
+  margin: 0;
+  padding-left: 1.1rem;
 }
 
 /* AUTHOR'S COMMENTS (HIDDEN BY DEFAULT) */
