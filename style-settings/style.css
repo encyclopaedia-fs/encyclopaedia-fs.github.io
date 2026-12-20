@@ -115,7 +115,8 @@ hr {
 /* WIKIPEDIA-STYLE INFOBOX */
 .infobox {
   float: right;
-  width: clamp(240px, 33.33%, 380px);
+  table-layout: fixed;
+  width: clamp(260px, 36%, 440px);
   max-width: 100%;
   margin: 0 0 1rem 1.25rem;
   border: 1px solid var(--border-color);
@@ -134,8 +135,7 @@ hr {
 
 .infobox caption,
 .infobox thead th,
-.infobox th[colspan],
-.infobox td[colspan] {
+.infobox th[colspan] {
   padding: 0.55rem;
   font-weight: bold;
   text-align: center;
@@ -222,7 +222,6 @@ hr {
   border: 1px solid #666666;
   font-size: 0.8em;
 }
-
 
 .palette-card .card-table-head,
 .palette-card .card-table-row {
