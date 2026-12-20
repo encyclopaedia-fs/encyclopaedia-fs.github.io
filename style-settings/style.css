@@ -116,7 +116,7 @@ hr {
 .infobox {
   float: right;
   table-layout: fixed;
-  width: clamp(260px, 36%, 440px);
+  width: clamp(270px, 39%, 450px);
   max-width: 100%;
   margin: 0 0 1rem 1.25rem;
   border: 1px solid var(--border-color);
